@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divyansh | Aspiring Developer & Student</title>
+  <meta name="description" content="Personal portfolio of Divyansh - Aspiring Software Developer, Student, and Tech Enthusiast.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Background Glows -->
+  <div class="ambient-glow glow-top-left" aria-hidden="true"></div>
+  <div class="ambient-glow glow-top-right" aria-hidden="true"></div>
+  <div class="ambient-glow glow-middle" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">Divyansh</span>
+        <span class="logo-slash">/</span>
+        <span class="logo-bracket">&gt;</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#learning" class="nav-link">Learning Journey</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-container">
+        
+        <!-- Hero Text Content -->
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span class="status-text">Learning & Growing Every Day</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Divyansh.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Aspiring Developer <span class="separator">|</span> Student <span class="separator">|</span> Tech Enthusiast
+          </p>
+
+          <p class="hero-description">
+            I'm building my foundation in programming, exploring developer tools, and improving my problem-solving skills one step at a time.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#learning" class="btn btn-primary">
+              <span>Explore My Journey</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+              <i class="fa-regular fa-paper-plane"></i>
+            </a>
+          </div>
+
+          <!-- Quick Stat / Focus Highlights -->
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <span class="highlight-num">Python</span>
+              <span class="highlight-label">Primary Language</span>
+            </div>
+            <div class="highlight-divider"></div>
+            <div class="highlight-item">
+              <span class="highlight-num">CLI & Git</span>
+              <span class="highlight-label">Core Dev Tools</span>
+            </div>
+            <div class="highlight-divider"></div>
+            <div class="highlight-item">
+              <span class="highlight-num">SIH</span>
+              <span class="highlight-label">Hackathon Experience</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero CSS Code Illustration -->
+        <div class="hero-visual">
+          <div class="code-window">
+            
+            <!-- Window Top Bar -->
+            <div class="window-header">
+              <div class="window-controls">
+                <span class="control-dot close"></span>
+                <span class="control-dot minimize"></span>
+                <span class="control-dot maximize"></span>
+              </div>
+              <div class="window-tab">
+                <i class="fa-brands fa-python tab-icon"></i>
+                <span class="tab-title">developer_profile.py</span>
+              </div>
+              <div class="window-badge">Python 3.12</div>
+            </div>
+
+            <!-- Code Content Body -->
+            <div class="window-body">
+              <pre><code><span class="code-line"><span class="line-num">01</span><span class="keyword">class</span> <span class="class-name">AspiringDeveloper</span>:</span>
+<span class="code-line"><span class="line-num">02</span>    <span class="keyword">def</span> <span class="func-name">__init__</span>(<span class="param">self</span>):</span>
+<span class="code-line"><span class="line-num">03</span>        <span class="param">self</span>.name = <span class="string">"Divyansh"</span></span>
+<span class="code-line"><span class="line-num">04</span>        <span class="param">self</span>.role = <span class="string">"Student &amp; Learner"</span></span>
+<span class="code-line"><span class="line-num">05</span>        <span class="param">self</span>.current_focus = [</span>
+<span class="code-line"><span class="line-num">06</span>            <span class="string">"Python"</span>, <span class="string">"CLI"</span>,</span>
+<span class="code-line"><span class="line-num">07</span>            <span class="string">"Git &amp; GitHub"</span>, <span class="string">"DSA"</span></span>
+<span class="code-line"><span class="line-num">08</span>        ]</span>
+<span class="code-line"><span class="line-num">09</span>        <span class="param">self</span>.is_learning = <span class="boolean">True</span></span>
+<span class="code-line"><span class="line-num">10</span></span>
+<span class="code-line"><span class="line-num">11</span>    <span class="keyword">def</span> <span class="func-name">daily_goal</span>(<span class="param">self</span>):</span>
+<span class="code-line"><span class="line-num">12</span>        <span class="param">self</span>.solve_problems()</span>
+<span class="code-line"><span class="line-num">13</span>        <span class="keyword">return</span> <span class="string">"Continuous Improvement 🚀"</span></span>
+<span class="code-line"><span class="line-num">14</span></span>
+<span class="code-line"><span class="line-num">15</span>me = <span class="class-name">AspiringDeveloper</span>()</span>
+<span class="code-line active-line"><span class="line-num">16</span><span class="func-name">print</span>(me.daily_goal())<span class="cursor"></span></span></code></pre>
+            </div>
+
+            <!-- Terminal Output Section -->
+            <div class="window-terminal">
+              <div class="terminal-prefix"><span class="terminal-arrow">➜</span> <span class="terminal-dir">~/portfolio</span> <span class="terminal-git">(main)</span> python developer_profile.py</div>
+              <div class="terminal-output"><span class="terminal-check">✔</span> Continuous Improvement 🚀</div>
+            </div>
+
+            <!-- Floating Decorative Badges -->
+            <div class="floating-badge badge-top-right">
+              <i class="fa-brands fa-git-alt badge-icon git-color"></i>
+              <span>git commit -m "feat: growth"</span>
+            </div>
+            <div class="floating-badge badge-bottom-left">
+              <i class="fa-solid fa-terminal badge-icon cli-color"></i>
+              <span>zsh ready</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section section">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">// Who I Am</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="about-grid">
+          
+          <div class="about-card glass-panel">
+            <div class="about-icon-header">
+              <div class="icon-orb purple-glow">
+                <i class="fa-solid fa-laptop-code"></i>
+              </div>
+              <div class="about-meta">
+                <h3>My Drive &amp; Mission</h3>
+                <span class="sub-label">Building from First Principles</span>
+              </div>
+            </div>
+            
+            <p class="about-text">
+              I am a beginner student with a deep passion for technology and software engineering. I find great satisfaction in discovering how computer systems work, writing clean logical code, and turning abstract concepts into practical programs.
+            </p>
+            <p class="about-text">
+              Rather than rushing into complex frameworks, I am deliberately building a strong foundation in core computer science essentials: mastering the Linux/Unix command-line interface, writing disciplined Python code, understanding version control with Git &amp; GitHub, and sharpening my mathematical reasoning for competitive problem solving.
+            </p>
+            <p class="about-text">
+              My participation in the <strong>Smart India Hackathon (SIH)</strong> gave me firsthand appreciation of teamwork, quick technical ideation, and collaborative problem-solving. I am committed to continuous learning, patient practice, and consistent daily improvement.
+            </p>
+
+            <div class="core-values">
+              <div class="value-chip">
+                <i class="fa-solid fa-check"></i>
+                <span>Honest Learning</span>
+              </div>
+              <div class="value-chip">
+                <i class="fa-solid fa-check"></i>
+                <span>Strong Fundamentals</span>
+              </div>
+              <div class="value-chip">
+                <i class="fa-solid fa-check"></i>
+                <span>Team Collaboration</span>
+              </div>
+              <div class="value-chip">
+                <i class="fa-solid fa-check"></i>
+                <span>Problem Solving</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Profile Info Column -->
+          <div class="about-side-cards">
+            
+            <div class="info-card glass-panel">
+              <div class="info-icon neon-glow">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <div>
+                <h4>Current Status</h4>
+                <p>Student &amp; Aspiring Software Developer</p>
+              </div>
+            </div>
+
+            <div class="info-card glass-panel">
+              <div class="info-icon purple-glow">
+                <i class="fa-solid fa-compass"></i>
+              </div>
+              <div>
+                <h4>Learning Direction</h4>
+                <p>Python, Dev Tools, Data Structures &amp; Math</p>
+              </div>
+            </div>
+
+            <div class="info-card glass-panel">
+              <div class="info-icon neon-glow">
+                <i class="fa-solid fa-people-group"></i>
+              </div>
+              <div>
+                <h4>Collaborative Spirit</h4>
+                <p>Team Player &amp; Smart India Hackathon Participant</p>
+              </div>
+            </div>
+
+            <div class="info-card glass-panel quote-card">
+              <i class="fa-solid fa-quote-left quote-icon"></i>
+              <p class="quote-text">
+                "Small, consistent efforts compounded over time create substantial engineering competence."
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Learning Journey Section -->
+    <section id="learning" class="learning-section section">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">// Current Roadmaps</span>
+          <h2 class="section-title">My Learning <span class="gradient-text">Journey</span></h2>
+          <p class="section-desc">
+            A transparent overview of the skills, technologies, and academic topics I am actively learning, practicing, and refining.
+          </p>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="journey-grid">
+          
+          <!-- Card 1: Python -->
+          <div class="journey-card glass-panel">
+            <div class="card-top">
+              <div class="card-icon-wrap python-color">
+                <i class="fa-brands fa-python"></i>
+              </div>
+              <span class="badge badge-learning">
+                <span class="badge-dot"></span> Currently Learning
+              </span>
+            </div>
+            <h3 class="card-title">Python Programming</h3>
+            <p class="card-description">
+              Learning core language syntax, variables, conditionals, data structures (lists, dicts, sets, tuples), functions, and basic object-oriented principles.
+            </p>
+            <div class="card-tags">
+              <span class="tech-tag">Syntax</span>
+              <span class="tech-tag">Logic</span>
+              <span class="tech-tag">Data Structures</span>
+              <span class="tech-tag">OOP Basics</span>
+            </div>
+          </div>
+
+          <!-- Card 2: CLI -->
+          <div class="journey-card glass-panel">
+            <div class="card-top">
+              <div class="card-icon-wrap cli-color">
+                <i class="fa-solid fa-terminal"></i>
+              </div>
+              <span class="badge badge-learning">
+                <span class="badge-dot"></span> Currently Learning
+              </span>
+            </div>
+            <h3 class="card-title">Command Line Interface</h3>
+            <p class="card-description">
+              Mastering the terminal environment: navigating file trees, managing directories and permissions, piping data, using flags, and running scripts comfortably from the CLI.
+            </p>
+            <div class="card-tags">
+              <span class="tech-tag">Bash / Zsh</span>
+              <span class="tech-tag">File System</span>
+              <span class="tech-tag">Pipes &amp; Redirection</span>
+              <span class="tech-tag">Shell Tools</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Git & GitHub -->
+          <div class="journey-card glass-panel">
+            <div class="card-top">
+              <div class="card-icon-wrap git-color">
+                <i class="fa-brands fa-git-alt"></i>
+              </div>
+              <span class="badge badge-practicing">
+                <span class="badge-dot"></span> Practicing
+              </span>
+            </div>
+            <h3 class="card-title">Git &amp; GitHub</h3>
+            <p class="card-description">
+              Gaining confidence in version control workflows: initializing repos, staging, committing changes, branching, pushing to remote repositories, and tracking code history.
+            </p>
+            <div class="card-tags">
+              <span class="tech-tag">Version Control</span>
+              <span class="tech-tag">Commits</span>
+              <span class="tech-tag">Branching</span>
+              <span class="tech-tag">GitHub Remotes</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Basic Mathematics -->
+          <div class="journey-card glass-panel">
+            <div class="card-top">
+              <div class="card-icon-wrap math-color">
+                <i class="fa-solid fa-calculator"></i>
+              </div>
+              <span class="badge badge-practicing">
+                <span class="badge-dot"></span> Revising
+              </span>
+            </div>
+            <h3 class="card-title">Basic Mathematics</h3>
+            <p class="card-description">
+              Revisiting fundamental math topics essential for computer science: number theory basics, divisibility, prime numbers, algebra, combinatorics, and discrete logic.
+            </p>
+            <div class="card-tags">
+              <span class="tech-tag">Number Theory</span>
+              <span class="tech-tag">Algebra</span>
+              <span class="tech-tag">Combinatorics</span>
+              <span class="tech-tag">Logical Proofs</span>
+            </div>
+          </div>
+
+          <!-- Card 5: Codeforces -->
+          <div class="journey-card glass-panel">
+            <div class="card-top">
+              <div class="card-icon-wrap codeforces-color">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <span class="badge badge-practicing">
+                <span class="badge-dot"></span> Practicing
+              </span>
+            </div>
+            <h3 class="card-title">Codeforces Problem Solving</h3>
+            <p class="card-description">
+              Practicing entry-level competitive programming questions (Div. 3 / Div. 4) to develop logical thinking, pattern recognition, and speed in breaking down algorithmic problems.
+            </p>
+            <div class="card-tags">
+              <span class="tech-tag">Competitive Coding</span>
+              <span class="tech-tag">Problem Solving</span>
+              <span class="tech-tag">Logic Building</span>
+              <span class="tech-tag">Time Complexity</span>
+            </div>
+          </div>
+
+          <!-- Card 6: Smart India Hackathon -->
+          <div class="journey-card glass-panel">
+            <div class="card-top">
+              <div class="card-icon-wrap sih-color">
+                <i class="fa-solid fa-users-gear"></i>
+              </div>
+              <span class="badge badge-team">
+                <span class="badge-dot"></span> Team Experience
+              </span>
+            </div>
+            <h3 class="card-title">Smart India Hackathon</h3>
+            <p class="card-description">
+              Participated as an enthusiastic team member in SIH. Collaborated with peers under tight deadlines, brainstormed real-world solutions, and experienced agile team communication.
+            </p>
+            <div class="card-tags">
+              <span class="tech-tag">Hackathon</span>
+              <span class="tech-tag">Team Collaboration</span>
+              <span class="tech-tag">Ideation</span>
+              <span class="tech-tag">Time Management</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects & Experience Section -->
+    <section id="projects" class="projects-section section">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">// Hands-On Practice</span>
+          <h2 class="section-title">Projects &amp; <span class="gradient-text">Experience</span></h2>
+          <p class="section-desc">
+            Authentic records of my hands-on practice sessions, lab experiments, and collaborative team endeavors.
+          </p>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="projects-grid">
+          
+          <!-- Experience Card 1 -->
+          <div class="project-card glass-panel">
+            <div class="project-header">
+              <div class="project-type-tag">
+                <i class="fa-solid fa-laptop-file"></i>
+                <span>Practice &amp; Exercises</span>
+              </div>
+              <span class="status-indicator">In Progress</span>
+            </div>
+            
+            <h3 class="project-title">Python Beginner Practice</h3>
+            <p class="project-description">
+              A curated collection of fundamental Python exercises, algorithmic puzzles, and beginner script experiments. Focuses on writing readable code, implementing loops, manipulation of lists/dictionaries, and converting mathematical ideas into working programs.
+            </p>
+
+            <div class="project-highlights-list">
+              <div class="list-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Writing modular functions &amp; control flow exercises</span>
+              </div>
+              <div class="list-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Practicing basic math &amp; number theory scripts in Python</span>
+              </div>
+              <div class="list-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Building muscle memory for Pythonic syntax and error debugging</span>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <div class="tech-stack-row">
+                <span class="tech-tag">Python 3</span>
+                <span class="tech-tag">VS Code</span>
+                <span class="tech-tag">Algorithms Basics</span>
+              </div>
+              <div class="project-badge-note">
+                <i class="fa-solid fa-book-open"></i> Learning Track
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience Card 2 -->
+          <div class="project-card glass-panel">
+            <div class="project-header">
+              <div class="project-type-tag">
+                <i class="fa-solid fa-terminal"></i>
+                <span>Dev Environment</span>
+              </div>
+              <span class="status-indicator">In Progress</span>
+            </div>
+            
+            <h3 class="project-title">CLI and Git Learning</h3>
+            <p class="project-description">
+              Hands-on exploration of developer terminal tools and repository management. Practicing standard Git operations directly from the command line, understanding directory structures, managing SSH keys, and building clean commit histories for my personal practice code.
+            </p>
+
+            <div class="project-highlights-list">
+              <div class="list-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Familiarity with standard Unix CLI commands &amp; navigation</span>
+              </div>
+              <div class="list-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Executing Git init, add, commit, branch, checkout, and push</span>
+              </div>
+              <div class="list-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Managing remote repositories and understanding GitHub workflows</span>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <div class="tech-stack-row">
+                <span class="tech-tag">Git</span>
+                <span class="tech-tag">GitHub</span>
+                <span class="tech-tag">Bash / Zsh</span>
+                <span class="tech-tag">Terminal</span>
+              </div>
+              <div class="project-badge-note">
+                <i class="fa-solid fa-wrench"></i> Workflow Practice
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience Card 3 -->
+          <div class="project-card glass-panel">
+            <div class="project-header">
+              <div class="project-type-tag">
+                <i class="fa-solid fa-trophy"></i>
+                <span>National Hackathon</span>
+              </div>
+              <span class="status-indicator team">Completed Team Participation</span>
+            </div>
+            
+            <h3 class="project-title">Smart India Hackathon Participation</h3>
+            <p class="project-description">
+              Participated as an engaged team member in the prestigious Smart India Hackathon (SIH). Collaborated closely with teammates to evaluate problem statements, contribute to solution ideation, assist in research, and learn the dynamics of teamwork in a high-energy competition.
+            </p>
+
+            <div class="project-highlights-list">
+              <div class="list-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Contributed to brainstorming &amp; solution design discussions</span>
+              </div>
+              <div class="list-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Coordinated with team members across different technical tasks</span>
+              </div>
+              <div class="list-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Gained invaluable exposure to national-level problem solving</span>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <div class="tech-stack-row">
+                <span class="tech-tag">Teamwork</span>
+                <span class="tech-tag">Ideation</span>
+                <span class="tech-tag">Problem Solving</span>
+                <span class="tech-tag">Hackathon</span>
+              </div>
+              <div class="project-badge-note">
+                <i class="fa-solid fa-users"></i> Team Experience
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">// Get In Touch</span>
+          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section-desc">
+            Whether you want to discuss technology, share programming advice, or connect with a dedicated student developer, I'd love to hear from you.
+          </p>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="contact-wrapper">
+          
+          <div class="contact-cards-grid">
+            
+            <!-- Email Card -->
+            <a href="mailto:divyansh.developer@example.com" class="contact-card glass-panel">
+              <div class="contact-icon-box purple-glow">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-label">Email Me</span>
+                <span class="contact-value">divyansh.developer@example.com</span>
+              </div>
+              <div class="contact-arrow">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </div>
+            </a>
+
+            <!-- GitHub Card -->
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-card glass-panel">
+              <div class="contact-icon-box neon-glow">
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-label">GitHub Profile</span>
+                <span class="contact-value">github.com/divyansh</span>
+              </div>
+              <div class="contact-arrow">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </div>
+            </a>
+
+            <!-- LinkedIn Card -->
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="contact-card glass-panel">
+              <div class="contact-icon-box purple-glow">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-label">LinkedIn Profile</span>
+                <span class="contact-value">linkedin.com/in/divyansh</span>
+              </div>
+              <div class="contact-arrow">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </div>
+            </a>
+
+          </div>
+
+          <!-- Friendly Note Panel -->
+          <div class="contact-note-box glass-panel">
+            <div class="note-header">
+              <i class="fa-solid fa-hand-wave wave-icon"></i>
+              <h3>Open to Feedback &amp; Mentorship</h3>
+            </div>
+            <p>
+              As an aspiring developer at the start of my engineering journey, I always welcome feedback, recommendations for good books/courses, and problem-solving tips from senior developers and peers.
+            </p>
+            <div class="note-action">
+              <a href="mailto:divyansh.developer@example.com" class="btn btn-primary">
+                <span>Say Hello</span>
+                <i class="fa-regular fa-paper-plane"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-bracket">&lt;</span>
+          <span class="logo-name">Divyansh</span>
+          <span class="logo-slash">/</span>
+          <span class="logo-bracket">&gt;</span>
+        </a>
+        <p class="footer-tagline">Building a strong technical foundation, one line of code at a time.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#learning">Learning Journey</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Divyansh | Built with HTML &amp; CSS</p>
+        <a href="#home" class="back-to-top" title="Back to top">
+          <span>Back to Top</span>
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
+

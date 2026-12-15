@@ -207,6 +207,25 @@
     });
   }
 
+
+  // 7) Subtle pointer parallax gives the background a modern sense of depth.
+  function setupAtmosphere() {
+    const backdrop = $(".cinematic-backdrop");
+    if (!backdrop || reducedMotion || !matchMedia("(pointer:fine)").matches) return;
+    let queued = false;
+    addEventListener("pointermove", event => {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => {
+        const x = (event.clientX / innerWidth - .5) * 2;
+        const y = (event.clientY / innerHeight - .5) * 2;
+        backdrop.style.setProperty("--pointer-x", x.toFixed(3));
+        backdrop.style.setProperty("--pointer-y", y.toFixed(3));
+        queued = false;
+      });
+    }, { passive: true });
+  }
+
   // Boot after deferred libraries have loaded.
   createStarfield();
   setupMotion();
@@ -214,4 +233,5 @@
   setupCursor();
   setupTerminal();
   setupCopyEmail();
+  setupAtmosphere();
 })(); 

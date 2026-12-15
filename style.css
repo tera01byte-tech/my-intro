@@ -420,3 +420,140 @@ button { color: inherit; }
   .mission-info h3 { font-size: 23px; }
 }
 @media (prefers-reduced-motion: reduce) { .cinematic-backdrop::after { animation: none; } }
+
+
+/* V5 — contemporary cinematic atmosphere: layered light, depth and pointer parallax */
+.cinematic-backdrop {
+  transform: translate3d(calc(var(--pointer-x, 0) * -7px), calc(var(--pointer-y, 0) * -5px), 0) scale(1.025);
+  transition: transform .8s cubic-bezier(.2,.7,.2,1);
+  background-size: 160% 160%;
+  animation: cinematic-colour-flow 34s ease-in-out infinite alternate;
+}
+.cinematic-backdrop::before {
+  opacity: .34;
+  background-image:
+    radial-gradient(ellipse at 18% 24%, rgba(210,174,145,.24), transparent 35%),
+    radial-gradient(ellipse at 82% 28%, rgba(133,151,178,.2), transparent 38%),
+    radial-gradient(ellipse at 50% 72%, rgba(225,159,113,.19), transparent 42%),
+    linear-gradient(115deg, transparent 20%, rgba(255,232,207,.055) 48%, transparent 72%);
+  background-size: 150% 150%, 140% 140%, 160% 160%, 220% 100%;
+  animation: cloud-drift 48s ease-in-out infinite alternate;
+}
+.cinematic-backdrop::after {
+  left: calc(50% + var(--pointer-x, 0) * 16px);
+  top: calc(37% + var(--pointer-y, 0) * 10px);
+  box-shadow: 0 0 90px 24px rgba(239,177,129,.09), 0 0 180px 55px rgba(154,139,151,.06);
+}
+.aurora-one { animation: aurora-flow-one 42s ease-in-out infinite alternate, warm-ribbon 29s ease-in-out infinite alternate; }
+.aurora-two { animation: aurora-flow-two 51s ease-in-out infinite alternate-reverse; }
+.nebula-one { opacity: .72; animation-duration: 58s; }
+.nebula-two { opacity: .7; animation-duration: 67s; }
+.atmosphere-mist { animation: mist-slide 38s ease-in-out infinite alternate; }
+.opening::before { animation: hero-glow 15s ease-in-out infinite alternate; }
+.opening h1 { text-shadow: 0 10px 70px rgba(0,0,0,.22); }
+.opening h1 > span:first-child { font-size: clamp(1rem, 2vw, 1.45rem); letter-spacing: .42em; }
+.hero-name { background: linear-gradient(110deg, #fff0dc 5%, #e6b77e 45%, #fff7e9 72%, #c8a18c 100%); background-size: 220% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: title-sheen 12s ease-in-out infinite alternate; }
+.opening-terminal { color: rgba(248,231,209,.78); font: 600 10px var(--body); letter-spacing: .22em; }
+.opening-terminal .prompt { color: #e6b77e; }
+.site-header { backdrop-filter: blur(2px); }
+.scene-nav a { padding: 8px 2px; position: relative; }
+.scene-nav a::after { content: ""; position: absolute; left: 0; bottom: 1px; width: 100%; height: 1px; background: #e6b77e; transform: scaleX(0); transform-origin: right; transition: transform .35s ease; }
+.scene-nav a:hover::after, .scene-nav a.active::after { transform: scaleX(1); transform-origin: left; }
+.skill-card, .mission-card, .briefing { backdrop-filter: blur(12px); box-shadow: 0 24px 80px rgba(0,0,0,.28), inset 0 1px rgba(255,255,255,.035); }
+.skill-card { border-radius: 8px; background: linear-gradient(145deg, rgba(42,39,39,.66), rgba(16,17,22,.82)); }
+.mission-card { border-radius: 8px; }
+.poster-art { height: 250px; }
+.briefing { border-radius: 10px; }
+.contact-email { border-radius: 6px; }
+@keyframes cinematic-colour-flow { 0% { background-position: 42% 40%; } 100% { background-position: 58% 62%; } }
+@keyframes cloud-drift { 0% { transform: translate3d(-2%, 0, 0) scale(1); background-position: 0% 50%, 100% 40%, 50% 100%, 0% 50%; } 100% { transform: translate3d(3%, -2%, 0) scale(1.08); background-position: 100% 30%, 0% 65%, 55% 0%, 100% 50%; } }
+@keyframes warm-ribbon { 0% { opacity: .1; } 100% { opacity: .22; } }
+@keyframes mist-slide { from { transform: translateX(-5%) scaleX(.92); opacity: .22; } to { transform: translateX(7%) scaleX(1.12); opacity: .5; } }
+@keyframes hero-glow { from { transform: translate3d(-2%, 0, 0) scale(.94); opacity: .65; } to { transform: translate3d(2%, -2%, 0) scale(1.08); opacity: 1; } }
+@keyframes title-sheen { from { background-position: 0% center; } to { background-position: 100% center; } }
+@media (max-width: 700px) {
+  .cinematic-backdrop { transform: none; }
+  .opening-terminal { top: 15%; left: 7%; font-size: 8px; }
+  .opening h1 > span:first-child { letter-spacing: .22em; }
+  .poster-art { height: 190px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cinematic-backdrop, .cinematic-backdrop::before, .aurora-one, .aurora-two, .nebula-one, .nebula-two, .atmosphere-mist, .opening::before, .hero-name { animation: none !important; transition: none !important; }
+}
+
+
+/* V6 — MIDNIGHT CUT: deeper blacks, restrained colour and slow cinematic movement */
+:root {
+  --bg: #030406;
+  --panel: #08090d;
+  --panel-2: #101116;
+  --text: #f2eee8;
+  --muted: #96939a;
+  --line: rgba(214, 190, 164, .14);
+}
+body { background: #030406; }
+.cinematic-backdrop {
+  background-color: #030406;
+  background-image:
+    radial-gradient(ellipse at 50% 38%, rgba(91, 68, 59, .16), transparent 38%),
+    radial-gradient(ellipse at 12% 75%, rgba(54, 48, 68, .12), transparent 42%),
+    linear-gradient(180deg, #030406 0%, #08090e 52%, #030406 100%);
+}
+.cinematic-backdrop::before {
+  opacity: .48;
+  background-image:
+    radial-gradient(ellipse at 18% 26%, rgba(164, 126, 98, .13), transparent 34%),
+    radial-gradient(ellipse at 78% 32%, rgba(105, 105, 133, .11), transparent 37%),
+    radial-gradient(ellipse at 52% 78%, rgba(127, 89, 73, .12), transparent 44%),
+    linear-gradient(115deg, transparent 28%, rgba(238, 216, 190, .035) 49%, transparent 70%);
+  filter: saturate(.72);
+}
+.midnight-haze {
+  position: absolute; z-index: 1; inset: 18% -20% 8%; pointer-events: none;
+  opacity: .5; filter: blur(48px);
+  background: radial-gradient(ellipse at 30% 55%, rgba(117, 91, 83, .13), transparent 38%),
+              radial-gradient(ellipse at 75% 40%, rgba(84, 83, 111, .12), transparent 40%);
+  animation: haze-float 42s ease-in-out infinite alternate;
+}
+.light-sweep {
+  position: absolute; z-index: 2; top: -30%; bottom: -30%; left: -45%; width: 32%;
+  pointer-events: none; opacity: 0; transform: rotate(18deg);
+  background: linear-gradient(90deg, transparent, rgba(227, 197, 164, .045), transparent);
+  filter: blur(16px); animation: light-sweep 26s ease-in-out infinite;
+}
+@keyframes haze-float {
+  0% { transform: translate3d(-3%, 2%, 0) scale(.94); opacity: .28; }
+  100% { transform: translate3d(4%, -3%, 0) scale(1.08); opacity: .58; }
+}
+@keyframes light-sweep {
+  0%, 56% { left: -45%; opacity: 0; }
+  64% { opacity: .9; }
+  82%, 100% { left: 125%; opacity: 0; }
+}
+.opening::before {
+  background: radial-gradient(circle, rgba(132, 99, 79, .15), rgba(63, 59, 77, .06) 38%, transparent 70%);
+}
+.hero-name {
+  background-image: linear-gradient(105deg, #f5eee4 0%, #c9a887 38%, #f7ead9 57%, #9d8d8a 82%, #f5eee4 100%);
+  text-shadow: 0 0 55px rgba(197, 157, 119, .12);
+}
+.studio, .eyebrow { color: #c7a985; }
+.title-rule { background: linear-gradient(90deg, transparent, #b99a78, transparent); }
+.scroll-line { background: #b99a78; }
+.scene-nav a:hover, .scene-nav a.active, .brand span, .accent { color: #c7a985; }
+.scene-nav a::after { background: #c7a985; }
+.skill-card { border-color: rgba(199, 169, 133, .17); background: linear-gradient(145deg, rgba(26, 25, 29, .82), rgba(7, 8, 12, .94)); }
+.skill-card::before { border-color: rgba(199, 169, 133, .16); box-shadow: 0 0 0 25px rgba(199,169,133,.018), 0 0 0 50px rgba(199,169,133,.012); }
+.skill-card:hover, .mission-card:hover { border-color: rgba(199, 169, 133, .55); }
+.skill-symbol, .skill-card p { color: #c7a985; }
+.chapter-no { color: #c7a985; border-color: rgba(199,169,133,.4); }
+.timeline-line { background: rgba(199,169,133,.16); }
+.timeline-fill { background: linear-gradient(#c7a985, #82758b); box-shadow: 0 0 15px rgba(199,169,133,.45); }
+.mission-card { background: rgba(8, 9, 13, .9); border-color: rgba(199,169,133,.13); }
+.briefing { background: linear-gradient(135deg, rgba(27,25,25,.9), rgba(7,8,12,.96)); }
+.contact { background: radial-gradient(ellipse at 50% 45%, rgba(135,99,74,.12), transparent 60%), rgba(5,6,9,.62); }
+#progress-bar { background: linear-gradient(90deg, #8b7d83, #c7a985, #eee0cc); }
+.letterbox { background: #020305; }
+@media (prefers-reduced-motion: reduce) {
+  .midnight-haze, .light-sweep { animation: none !important; }
+}

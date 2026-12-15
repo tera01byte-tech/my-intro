@@ -250,3 +250,32 @@ button { color: inherit; }
 @keyframes aurora-drift { from { transform: translate3d(-3%, -2%, 0) rotate(-17deg) scale(.94); } to { transform: translate3d(8%, 4%, 0) rotate(-9deg) scale(1.08); } }
 @media (max-width: 700px) { .aurora { filter: blur(48px); opacity: .09; } .mountain-range { height: 18vh; } .mountain-front { height: 12vh; } .panel-section { backdrop-filter: none; } }
 @media (prefers-reduced-motion: reduce) { .aurora { animation: none; } }
+
+
+/* SLOW ENVIRONMENTAL MOTION — drifting nebula, aurora and foreground mist */
+.cinematic-backdrop { isolation: isolate; }
+.aurora { will-change: transform, opacity; }
+.aurora-one { animation: aurora-flow-one 38s ease-in-out infinite alternate; }
+.aurora-two { animation: aurora-flow-two 47s ease-in-out infinite alternate; }
+@keyframes aurora-flow-one {
+  0% { transform: translate3d(-5vw, -2vh, 0) rotate(-18deg) scale(1); opacity: .09; }
+  50% { transform: translate3d(12vw, 5vh, 0) rotate(-9deg) scale(1.18); opacity: .19; }
+  100% { transform: translate3d(22vw, -3vh, 0) rotate(-20deg) scale(1.05); opacity: .12; }
+}
+@keyframes aurora-flow-two {
+  0% { transform: translate3d(7vw, 3vh, 0) rotate(14deg) scale(1.05); opacity: .08; }
+  55% { transform: translate3d(-15vw, -4vh, 0) rotate(4deg) scale(1.22); opacity: .17; }
+  100% { transform: translate3d(-24vw, 2vh, 0) rotate(17deg) scale(1); opacity: .1; }
+}
+.nebula { position: absolute; width: 58vw; height: 34vh; border-radius: 50%; filter: blur(82px); mix-blend-mode: screen; will-change: transform; }
+.nebula-one { top: 31%; left: -23%; background: radial-gradient(ellipse, rgba(31,115,151,.25), rgba(35,91,133,.08) 45%, transparent 72%); animation: nebula-float-one 54s ease-in-out infinite alternate; }
+.nebula-two { top: 43%; right: -24%; background: radial-gradient(ellipse, rgba(94,69,157,.2), rgba(28,112,132,.08) 48%, transparent 72%); animation: nebula-float-two 63s ease-in-out infinite alternate; }
+@keyframes nebula-float-one { from { transform: translate3d(0, 0, 0) scale(.92); } to { transform: translate3d(23vw, -9vh, 0) scale(1.22); } }
+@keyframes nebula-float-two { from { transform: translate3d(0, 0, 0) scale(1.08); } to { transform: translate3d(-19vw, 8vh, 0) scale(.9); } }
+.atmosphere-mist { position: absolute; z-index: 2; left: -20%; right: -20%; bottom: 8%; height: 20vh; opacity: .32; filter: blur(24px); background: linear-gradient(90deg, transparent, rgba(44,111,130,.12), rgba(113,94,155,.1), transparent); animation: mist-drift 32s ease-in-out infinite alternate; }
+@keyframes mist-drift { from { transform: translateX(-7%) translateY(8px); opacity: .16; } to { transform: translateX(7%) translateY(-13px); opacity: .38; } }
+.mountain-back { animation: ridge-drift 70s ease-in-out infinite alternate; }
+@keyframes ridge-drift { from { transform: translateX(-1.2%) scale(1); } to { transform: translateX(1.2%) scale(1.025); } }
+@media (prefers-reduced-motion: reduce) {
+  .aurora-one, .aurora-two, .nebula-one, .nebula-two, .atmosphere-mist, .mountain-back { animation: none !important; }
+}

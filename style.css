@@ -213,3 +213,40 @@ button { color: inherit; }
   .film-grain { display: none; }
   #space-canvas { opacity: .25; }
 }
+
+
+/* CINEMATIC ENVIRONMENT — restrained aurora, distant ridgelines and atmospheric depth */
+.cinematic-backdrop {
+  position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none;
+  background: radial-gradient(ellipse at 50% 110%, rgba(10,35,52,.58), transparent 54%),
+              linear-gradient(180deg, #050710 0%, #080d19 48%, #05070d 100%);
+}
+.cinematic-backdrop::before {
+  content: ""; position: absolute; inset: 0; opacity: .36;
+  background-image: radial-gradient(1px 1px at 12% 22%, #d8f8ff 98%, transparent),
+    radial-gradient(1px 1px at 28% 66%, #b9d7ff 98%, transparent),
+    radial-gradient(1px 1px at 73% 18%, #e4faff 98%, transparent),
+    radial-gradient(1px 1px at 86% 47%, #b8d9e9 98%, transparent),
+    radial-gradient(1px 1px at 55% 37%, #d8eaff 98%, transparent);
+  background-size: 330px 260px, 410px 350px, 370px 290px, 460px 390px, 520px 420px;
+}
+.aurora { position: absolute; width: 72vw; height: 42vh; top: 7%; border-radius: 50%; filter: blur(70px); opacity: .12; transform: rotate(-17deg); }
+.aurora-one { left: -18%; background: linear-gradient(90deg, transparent, rgba(45,213,190,.8), rgba(90,125,220,.55), transparent); animation: aurora-drift 34s ease-in-out infinite alternate; }
+.aurora-two { right: -22%; top: 19%; background: linear-gradient(90deg, transparent, rgba(107,91,210,.72), rgba(39,164,177,.55), transparent); animation: aurora-drift 42s ease-in-out infinite alternate-reverse; }
+.horizon-glow { position: absolute; left: -10%; right: -10%; bottom: 12%; height: 30vh; background: radial-gradient(ellipse at 50% 100%, rgba(42,125,145,.2), transparent 68%); filter: blur(28px); }
+.mountain-range { position: absolute; left: -5%; right: -5%; bottom: -1px; height: 27vh; opacity: .58; }
+.mountain-back { background: linear-gradient(180deg, rgba(17,34,49,.45), #080d16 80%); clip-path: polygon(0 67%, 9% 39%, 17% 65%, 27% 24%, 37% 63%, 49% 31%, 61% 70%, 73% 36%, 83% 65%, 92% 43%, 100% 70%, 100% 100%, 0 100%); filter: blur(1px); }
+.mountain-front { height: 18vh; opacity: .72; background: linear-gradient(180deg, #0b111c, #04060b 85%); clip-path: polygon(0 49%, 12% 70%, 23% 43%, 35% 74%, 47% 48%, 59% 73%, 71% 39%, 82% 68%, 92% 45%, 100% 61%, 100% 100%, 0 100%); }
+.scene { z-index: 1; }
+#space-canvas { z-index: 1; opacity: .42; }
+.opening { isolation: isolate; }
+.opening::after { content: ""; position: absolute; z-index: -1; left: 50%; bottom: 13%; width: min(76vw, 1000px); height: 1px; transform: translateX(-50%); background: linear-gradient(90deg, transparent, rgba(112,231,231,.4), rgba(161,138,255,.3), transparent); box-shadow: 0 0 38px 8px rgba(66,164,178,.12); }
+.panel-section { background-color: rgba(4,7,13,.44); backdrop-filter: blur(1.5px); }
+.about { background: linear-gradient(130deg, rgba(9,17,28,.66), rgba(4,5,10,.35)); }
+.toolkit { background: radial-gradient(ellipse at 80% 45%, rgba(45,73,116,.14), transparent 55%), rgba(4,7,13,.28); }
+.journey { background: linear-gradient(180deg, rgba(8,11,20,.72), rgba(4,5,10,.55)); }
+.missions { background: radial-gradient(ellipse at 10% 80%, rgba(83,48,120,.1), transparent 50%), rgba(4,7,13,.3); }
+.contact { background: radial-gradient(ellipse at 50% 45%, rgba(37,75,105,.16), transparent 60%), rgba(4,7,13,.25); }
+@keyframes aurora-drift { from { transform: translate3d(-3%, -2%, 0) rotate(-17deg) scale(.94); } to { transform: translate3d(8%, 4%, 0) rotate(-9deg) scale(1.08); } }
+@media (max-width: 700px) { .aurora { filter: blur(48px); opacity: .09; } .mountain-range { height: 18vh; } .mountain-front { height: 12vh; } .panel-section { backdrop-filter: none; } }
+@media (prefers-reduced-motion: reduce) { .aurora { animation: none; } }
